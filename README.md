@@ -2,7 +2,7 @@
 
 # Hi, I'm Pierre 👋
 
-**Mobile software specialist.** I build cross-platform apps with Flutter, mostly for Android, Linux and the web.
+**Mobile Software Engineer at Imply Tecnologia.** I build cross-platform apps with Flutter, mostly for Android, Linux and the web.
 
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -11,16 +11,25 @@
 [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](https://ubuntu.com)
 
+🇺🇸 English · [🇧🇷 Português](#-português)
+
 </div>
 
 ---
 
 ## About me
 
+- 💼 **Mobile Software Engineer** at **Imply Tecnologia** since **September 2021**.
 - 📱 I build **mobile-first** apps that also run on the **desktop and the web** from a single codebase.
 - 🔐 I like **serverless** designs where the security rules do the work a backend would.
 - 🧩 I write small, well-tested REST clients for platforms that the official SDKs don't cover.
 - 🌱 Right now I'm working on **Android share targets** and **Ubuntu desktop integration**.
+
+## Experience
+
+| Role | Company | Period |
+| --- | --- | --- |
+| Mobile Software Engineer | Imply Tecnologia | Sep 2021 – present |
 
 ## Featured project
 
@@ -69,7 +78,8 @@
 This is where the next projects will go. 🚧
 
 <!--
-Template for a new project. Copy it above this comment and fill it in.
+Template for a new project. Copy it above this comment (and into the
+Portuguese section below) and fill it in.
 
 <table>
   <tr>
@@ -94,6 +104,59 @@ Template for a new project. Copy it above this comment and fill it in.
 
 ---
 
+## 🇧🇷 Português
+
+<details>
+<summary><b>Clique para ler em português</b></summary>
+
+<br>
+
+### Sobre mim
+
+- 💼 **Engenheiro de Software Mobile** na **Imply Tecnologia** desde **setembro de 2021**.
+- 📱 Desenvolvo apps **mobile-first** que também rodam no **desktop e na web** a partir de um único código-fonte.
+- 🔐 Gosto de arquiteturas **serverless**, em que as regras de segurança fazem o papel de um backend.
+- 🧩 Escrevo clientes REST pequenos e bem testados para plataformas que os SDKs oficiais não cobrem.
+- 🌱 No momento estou trabalhando em **compartilhamento pelo Android (share target)** e **integração com o desktop do Ubuntu**.
+
+### Experiência
+
+| Cargo | Empresa | Período |
+| --- | --- | --- |
+| Engenheiro de Software Mobile | Imply Tecnologia | set. 2021 – atual |
+
+### Projeto em destaque: [Burner](https://github.com/314rdev/burner-opensrc)
+
+**Compartilhamento de arquivos e textos no estilo AirDrop para Ubuntu, web e Android.**
+
+Arraste arquivos ou cole um texto e receba um código curto (`ABC-234`), um link e um QR code; depois é só abrir tudo em outro dispositivo. Os envios expiram entre 10 minutos e 7 dias e podem ser apagados após a primeira abertura. Links públicos funcionam uma única vez em qualquer navegador, sem precisar de login.
+
+**Por dentro**
+
+- **Sem backend.** Os clientes falam direto com o Firebase, e todas as permissões ficam nas regras de segurança do Firestore e do Storage.
+- **Um só código para todas as plataformas.** O FlutterFire não suporta Linux, então escrevi clientes REST em Dart puro para Firebase Auth, Firestore e Cloud Storage.
+- **Limpeza automática.** O app remove envios expirados ou já abertos, com uma política de TTL no Firestore e uma regra de ciclo de vida no bucket como garantia.
+- **Interface responsiva.** Menu lateral em telas largas, barra inferior no celular.
+
+➡️ [Ver o repositório](https://github.com/314rdev/burner-opensrc)
+
+### Em breve
+
+Os próximos projetos vão aparecer aqui. 🚧
+
+### Tecnologias
+
+| Área | Ferramentas |
+| --- | --- |
+| Mobile e multiplataforma | Flutter, Dart, Android, Kotlin |
+| Nuvem | Firebase Auth, Cloud Firestore, Cloud Storage, Firebase Hosting, Google Cloud |
+| Desktop | Linux / Ubuntu (GTK), integração com o desktop |
+| Ferramentas | Git, Firebase CLI, `gcloud`, scripts em Python |
+
+</details>
+
+---
+
 <div align="center">
-<sub>Thanks for stopping by ⭐</sub>
+<sub>Thanks for stopping by · Obrigado pela visita ⭐</sub>
 </div>
