@@ -39,7 +39,7 @@
       <img src="assets/burner-icon.png" alt="Burner icon" width="80">
     </td>
     <td valign="top">
-      <h3><a href="https://github.com/314rdev/burner-opensrc">Burner</a></h3>
+      <h3><a href="https://github.com/314rdev/burner-portif">Burner</a></h3>
       <p><b>AirDrop-style file and text sharing for Ubuntu, the web and Android.</b></p>
       <p>
         Drop files or text in and get a short code (<code>ABC-234</code>), a link and a QR code,
@@ -71,7 +71,7 @@
 - **Cleans up after itself.** Expired and burned drops are removed by the app, with a Firestore TTL policy and a bucket lifecycle rule as a backstop.
 - **Responsive UI.** A navigation rail on wide windows, a bottom bar on phones.
 
-➡️ [View the repository](https://github.com/314rdev/burner-opensrc)
+➡️ [View the repository](https://github.com/314rdev/burner-portif)
 
 ## More coming soon
 
@@ -125,7 +125,7 @@ Portuguese section below) and fill it in.
 | --- | --- | --- |
 | Engenheiro de Software Mobile | Imply Tecnologia | set. 2021 – atual |
 
-### Projeto em destaque: [Burner](https://github.com/314rdev/burner-opensrc)
+### Projeto em destaque: [Burner](https://github.com/314rdev/burner-portif)
 
 **Compartilhamento de arquivos e textos no estilo AirDrop para Ubuntu, web e Android.**
 
@@ -138,7 +138,7 @@ Arraste arquivos ou cole um texto e receba um código curto (`ABC-234`), um link
 - **Limpeza automática.** O app remove envios expirados ou já abertos, com uma política de TTL no Firestore e uma regra de ciclo de vida no bucket como garantia.
 - **Interface responsiva.** Menu lateral em telas largas, barra inferior no celular.
 
-➡️ [Ver o repositório](https://github.com/314rdev/burner-opensrc)
+➡️ [Ver o repositório](https://github.com/314rdev/burner-portif)
 
 ### Em breve
 
