@@ -28,6 +28,17 @@
 | --- | --- | --- |
 | Mobile Software Engineer | Imply Tecnologia | Sep 2021 – present |
 
+## Skills
+
+| Area | Experience |
+| --- | --- |
+| Languages | Dart, Java (Android), Kotlin |
+| Frameworks | Flutter, native Android |
+| Backend services | Firebase (Auth, Firestore, Storage, Hosting), Google Cloud |
+| Payments & monetisation | AbacatePay (Pix), paid plans and subscriptions |
+| Shipping | Google Play publishing, Shorebird OTA patches, Linux and web releases |
+| Tooling | Git, GitHub Actions, Firebase CLI, `gcloud` |
+
 ## Projects
 
 | Project | What it does | Platforms | Status |
@@ -57,6 +68,17 @@ More at **[opii.dev](https://opii.dev)**.
 - Desenvolvo apps **mobile-first** que também rodam no **desktop e na web** com um único código.
 - Gosto de explorar serviços de terceiros, principalmente **Firebase** e **Google Cloud**.
 - Meus projetos ficam na minha pequena empresa, **[OpiiDev](https://opii.dev)**.
+
+**Competências**
+
+| Área | Experiência |
+| --- | --- |
+| Linguagens | Dart, Java (Android), Kotlin |
+| Frameworks | Flutter, Android nativo |
+| Serviços | Firebase (Auth, Firestore, Storage, Hosting), Google Cloud |
+| Pagamentos e monetização | AbacatePay (Pix), planos pagos e assinaturas |
+| Publicação | Google Play, patches OTA com Shorebird, versões para Linux e web |
+| Ferramentas | Git, GitHub Actions, Firebase CLI, `gcloud` |
 
 **Projetos**
 
