@@ -49,10 +49,6 @@
 
 More at **[opii.dev](https://opii.dev)**.
 
-## Repositories
-
-- [burner-portif](https://github.com/314rdev/burner-portif)
-
 ---
 
 ## 🇧🇷 Português
@@ -87,7 +83,5 @@ More at **[opii.dev](https://opii.dev)**.
 | **[Peteca](https://peteca.opii.dev)** | Compartilhamento no estilo AirDrop: arquivos ou texto viram código, link ou QR. | ✅ No ar |
 | **[ApkDrop](https://apkdrop.opii.dev)** | Distribuição privada de APKs para testadores, no estilo TestFlight. | 🧪 Beta |
 | **Ampulheta** | Controle de horas e remuneração por período de cobrança. | 🚧 Em breve |
-
-**Repositórios:** [burner-portif](https://github.com/314rdev/burner-portif)
 
 </details>
